@@ -30,17 +30,23 @@ This keeps dependencies tidy.
 cd technews_app
 python -m venv .venv
 .\.venv\Scripts\Activate
+```
 
 **macOS/Linux (bash/zsh):**
-cd technews_app
+```cd technews_app
 python3 -m venv .venv
 source .venv/bin/activate
+```
 
 ### 3. Install dependencies
+```
 pip install -r requirements.txt
+```
 
 ### 4. Run the app
+```
 python app.py
+```
 
 ### 5. Open in your browser
 Frontend: http://127.0.0.1:5000/
