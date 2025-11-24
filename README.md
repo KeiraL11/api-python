@@ -56,3 +56,5 @@ Important: use http:// not https://
 
 ### 6. Stop the app
 Press CTRL+C in the terminal to stop the server.
+
+Have fun!
